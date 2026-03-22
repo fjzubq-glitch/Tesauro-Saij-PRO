@@ -1,0 +1,22 @@
+{
+  "name": "lexsearch-mcp",
+  "version": "1.0.0",
+  "description": "Servidor MCP para bases jurídicas argentinas — SAIJ, InfoLEG, CSJN, Boletín Oficial",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "lexsearch-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["mcp", "derecho", "argentina", "juridico", "saij", "infoleg", "csjn"],
+  "author": "Franklin Zaldaña",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.22.0"
+  }
+}
